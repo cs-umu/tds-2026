@@ -64,8 +64,12 @@ En este repositorio se publicará la información relativa al seguimiento de la 
 11. Sesión 11 (semana 16 / noviembre)
     * [Tema 4: Patrones de Diseño - Estructurales](teoria/transparencias/04-tds-patrones_2_estructurales.pdf)
     * [Ejercicios PATRONES](ejercicios/02-ejercicios-patrones.pdf)
-11. Sesión 12 (semana 23 / noviembre)
+12. Sesión 12 (semana 23 / noviembre)
     * [Ejercicios PATRONES](ejercicios/02-ejercicios-patrones.pdf)
+13. Sesión 13 (semana 30 / noviembre)
+    * [Ejercicios PATRONES](ejercicios/02-ejercicios-patrones.pdf)
+    * [Examen Junio 2020](ejercicios/TDS-Examen-Junio-2020.pdf)
+    * [Examen Enero 2023](ejercicios/TDS-Examen-Enero-2024.pdf)
       
 ## Prácticas
 
@@ -115,6 +119,9 @@ En este repositorio se publicará la información relativa al seguimiento de la 
 
 11. Sesión 12 (semana 23 / noviembre)
     * [Práctica Patrones Diseño](practicas/08-patrones-diseno)
+12. Sesión 13 (semana 30 / noviembre)
+    * [Práctica Patrones Diseño](practicas/08-patrones-diseno)
+
     
 ## Proyecto
 
