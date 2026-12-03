@@ -26,8 +26,8 @@ En este repositorio se publicará la información relativa al seguimiento de la 
    * [Ejercicios PATRONES Soluciones](ejercicios/02-ejercicios-patrones-soluciones.pdf)
    * [Examen Junio 2020](ejercicios/TDS-Examen-Junio-2020.pdf)
    * [Examen Junio 2020 Soluciones](ejercicios/TDS-Examen-Junio-2020-Soluciones.pdf)
-   * [Examen Enero 2023](ejercicios/TDS-Examen-Enero-2024.pdf)
-   * [Examen Enero 2023](ejercicios/TDS-Examen-Enero-2024-Soluciones.pdf)
+   * [Examen Enero 2024](ejercicios/TDS-Examen-Enero-2024.pdf)
+   * [Examen Enero 2024 Soluciones](ejercicios/TDS-Examen-Enero-2024-Soluciones.pdf)
 
 ### Sesiones
 
