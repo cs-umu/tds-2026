@@ -23,6 +23,11 @@ En este repositorio se publicará la información relativa al seguimiento de la 
    * [Patrones Estructurales](teoria/transparencias/04-tds-patrones_2_estructurales.pdf)
    * [Patrones Comportamiento](teoria/transparencias/04-tds-patrones_3_comportamiento.pdf)
    * [Ejercicios PATRONES](ejercicios/02-ejercicios-patrones.pdf)
+   * [Ejercicios PATRONES Soluciones](ejercicios/02-ejercicios-patrones-soluciones.pdf)
+   * [Examen Junio 2020](ejercicios/TDS-Examen-Junio-2020.pdf)
+   * [Examen Junio 2020 Soluciones](ejercicios/TDS-Examen-Junio-2020-Soluciones.pdf)
+   * [Examen Enero 2023](ejercicios/TDS-Examen-Enero-2024.pdf)
+   * [Examen Enero 2023](ejercicios/TDS-Examen-Enero-2024-Soluciones.pdf)
 
 ### Sesiones
 
