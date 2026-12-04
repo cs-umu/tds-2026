@@ -124,9 +124,12 @@ En este repositorio se publicará la información relativa al seguimiento de la 
 
 11. Sesión 12 (semana 23 / noviembre)
     * [Práctica Patrones Diseño](practicas/08-patrones-diseno)
+    * [Boletin 1 Patrones Diseño](practicas/08-patrones-diseno/boletin-patrones-diseno-1.md)
+    * [Soluciones Boletin 1 Patrones Diseño](practicas/08-patrones-diseno/proyectos/proyectos-1.zip)
 12. Sesión 13 (semana 30 / noviembre)
     * [Práctica Patrones Diseño](practicas/08-patrones-diseno)
-
+    * [Boletin 2 Patrones Diseño](practicas/08-patrones-diseno/boletin-patrones-diseno-2.md)
+    * [Soluciones Boletin 2 Patrones Diseño](practicas/08-patrones-diseno/proyectos/proyectos-2.zip)
     
 ## Proyecto
 
